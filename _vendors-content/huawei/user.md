@@ -1,3 +1,6 @@
+GameSpace Nubia Ported All Device (1).zip
+1	Lưu trữ bị hỏng
+
 ---
 manufacturer:
     - huawei
